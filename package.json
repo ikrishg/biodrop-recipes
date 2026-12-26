@@ -1,7 +1,7 @@
 {
   "name": "linkfree-recipes",
   "version": "1.0.0",
-  "description": "Validate BioDrop/LinkFree profile, event and testimonial JSON against their schemas. Archived: the npm package is unpublished and the services are gone.",
+  "description": "Validate BioDrop/LinkFree profile and event JSON against their schemas. Archived: the npm package is unpublished and the services are gone.",
   "main": "dist/index.js",
   "type": "commonjs",
   "scripts": {
