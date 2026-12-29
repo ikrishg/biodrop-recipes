@@ -51,7 +51,7 @@ export async function validateBaseData (schema: types, data: Object): Promise<[B
 export async function validateBaseOne (schema: types, path: string): Promise<[Boolean, DefinedError[] | undefined]> {
   const data = JSON.parse((await readFile(path)).toString())
 
-  return await validateBaseData(data, schemas[schema])
+  return await validateBaseData(schema, data)
 }
 
 export async function validateBaseMany (schema: types, paths: string[]): Promise<{
