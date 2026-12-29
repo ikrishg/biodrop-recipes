@@ -26,7 +26,6 @@ A small TypeScript library that wraps [Ajv](https://ajv.js.org) with JSON schema
 
 ## Use it from source
 
-The package is marked `private`, so it cannot be published by accident.
 
 ```bash
 git clone https://github.com/ikrishg/biodrop-recipes.git
@@ -46,7 +45,6 @@ async function main () {
 main()
 ```
 
-I checked that a build from a clean install works and that an incomplete profile is rejected with Ajv errors. There are no automated tests.
 
 ## License
 
